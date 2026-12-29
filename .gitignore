@@ -1,0 +1,8 @@
+__pycache__/
+*.img
+*.key
+*.log
+minipkg/demo/
+minipkg/packages/
+otaboot/otaboot
+otaboot/otaboot-asan
